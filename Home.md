@@ -13,7 +13,7 @@ Development started around November 3, and on November 7, the script has been co
 
 ![image](https://github.com/user-attachments/assets/85e13432-b184-428e-be85-2ad22aba5af2)
 
-### Users are provided with very intuitive options. This software includes the following features:
+Users are provided with very intuitive options. This software includes the following features:
 - **Automatic GPU detection** for hardware encoding which makes your render fast.
 - **Automatic channel sorting**.
 - **Displays progress bar when rendering**.
