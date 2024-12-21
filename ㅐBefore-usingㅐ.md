@@ -20,17 +20,6 @@ Sometimes some built-in scripters are not found in Windows. (Usually [PowerShell
 * CScript / VBScript / WScript - In almost all cases **this should work**. If it doesn't, your `%PATH%` environment variable is **corrupt**.
 * [wmic](https://techcommunity.microsoft.com/blog/windows-itpro-blog/how-to-install-wmic-feature-on-demand-on-windows-11/4189530)
 
-@echo off
-TITLE NSOVVG Windows Built-in scripters validator
-wmic cpu get name >nul 2>nul
-if %errorlevel% equ 9009 ( echo ERROR: Couldn't find `wmic` on your pc [1/3] ) else ( echo OK: Found `wmic` on your pc [1/3] )
-powershell -Command Write-Host $PSVersionTable.PSVersion.Major >nul 2>nul
-if %errorlevel% equ 9009 ( echo ERROR: Couldn't find `powershell` on your pc [2/3] ) else ( echo OK: Found `powershell` on your pc [2/3] )
-CSCRIPT //b >nul 2>nul
-if %errorlevel% equ 9009 ( echo ERROR: Couldn't find `cscript` on your pc [3/3] ) else ( echo OK: Found `cscript` on your pc [3/3] )
-echo You can now close this window.
-pause >nul
-
 If you don't want to bother checking all of this one by one, try running the following code:
 ```BAT
 @echo off
