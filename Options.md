@@ -1,4 +1,5 @@
 The main screen of **NSOVVG** has several options that respond immediately to keyboard input thanks to the [`CHOISE`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/choice) command.
+
 ![NSOVVG](https://github.com/user-attachments/assets/69d700ba-6e0c-4a69-82fb-b53c18def8b7)
 
 "**Current Settings**" displays the global settings currently set for this project.
@@ -52,17 +53,52 @@ Each press toggles between [`p2p`](https://youtu.be/8nN_dsIJc1A?si=QnbElc2M-vwoS
 
 # [F] - Configure the audio channels
 This allows you to select one of the imported channels and change the `Label Text`, `Aplification`, and `Wave Color` settings.
+
 ![config](https://github.com/user-attachments/assets/5a902923-7540-4b18-8666-ab8834a514a6)
 
 ## [L] - Label Text
 This will pop up a small text box that allows you to directly set the text of the label for the selected channel.
-![LabelText](https://github.com/user-att
+
+![LabelText](https://github.com/user-attachments/assets/ac5be7a7-5ee4-48ef-a09f-f0b848ae0d3f)
 
 ## [A] - Amplification
 This will pop up a small number box that allows you to directly set the amplfication (gain) for the selected channel.
+
 ![Amplification](https://github.com/user-attachments/assets/bad2ab6b-0398-4f06-b9b6-87ed635ab34d)
-achments/assets/ac5be7a7-5ee4-48ef-a09f-f0b848ae0d3f)
 
 ## [W] - Wave Color
 This will pop up a color picker that allows you to directly set the color of the waveform for the selected channel.
+
 ![Color](https://github.com/user-attachments/assets/4fd660c0-2893-40b0-9ce1-41eca635afd0)
+
+# [G] - Global configuration
+This configures settings for bulk channels.
+
+![global](https://github.com/user-attachments/assets/e462170b-ad6b-40ce-a3a1-b3d6aef43d2f)
+
+## [L] - Label Text
+For variety, two basic presets and other options are provided, where `$` stands for the channel number.
+
+![labelmacro](https://github.com/user-attachments/assets/b7dfaa88-6641-4d24-b3ec-8a11ef8727e9)
+
+### [1] - "Channel No. $"
+\!\[channel$\]\(https://github.com/user-attachments/assets/cb5d7dd4-0091-4358-b7e9-2037d95696a6\)
+
+### [2] - "Channel #$"
+
+### [3] - Use the name of the file
+The label texts are set to the same as the file name.
+
+### [4] - Custom
+It works exactly the same as individual changes, with one small text box, but `$` is replaced with the channel number.
+
+### [5] - Clear
+Remove label text from all channels.
+
+
+
+## [A] - Amplification
+Same as [above](https://github.com/HeeminTV/NSOVVG/wiki/Options#a---amplification).
+
+## [W] - Wave Color
+Same as [above](https://github.com/HeeminTV/NSOVVG/wiki/Options#w---wave-color).
