@@ -3,7 +3,7 @@ The main screen of **NSOVVG** has several options that respond immediately to ke
 
 "**Current Settings**" displays the global settings currently set for this project.
 
-# [O] Open config file
+# [O] - Open config file
 You can load **NSOVVG** project files written as **`*.ini`**, which contains the settings the user has set and the channels.
 
 The file format is as follows: (File paths are not enclosed in quotes.)
@@ -33,3 +33,19 @@ color2=      - HEX color table for label text of waveform 2
 channel3=    - The exact path of waveform 3
 ...The same configuration is repeated for more channels...
 ```
+
+-# [S] - Save config file
+You can save the current **NSOVVG** project as **`*.ini`**, which contains the settings the user has set and the channels.
+
+For file format, see [`[O] - Open config file`](https://github.com/HeeminTV/NSOVVG/wiki/Options#o--open-config-file) above.
+
+-# [M] - Choose master audio
+Loads the master audio to be used in the video, and if nothing is loaded until the `[R] - Render!` option is selected, it will be mixed automatically. `*.wav;*.mp3` files are supported.
+
+-# [C] - Choose the audio channels
+Loads audio files for the waveform to appear in the video. Multiple selection is possible and `*.wav;*.mp3` files are supported.
+
+-# [D] - Change display mode
+Defines the mode of FFmpeg's [`showwaves`](https://ffmpeg.org/ffmpeg-filters.html#toc-showwaves) filter directly. 
+
+Each press toggles between `p2p`, `point`, and `line`.
