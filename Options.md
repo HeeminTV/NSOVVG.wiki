@@ -34,18 +34,35 @@ channel3=    - The exact path of waveform 3
 ...The same configuration is repeated for more channels...
 ```
 
--# [S] - Save config file
+# [S] - Save config file
 You can save the current **NSOVVG** project as **`*.ini`**, which contains the settings the user has set and the channels.
 
-For file format, see [`[O] - Open config file`](https://github.com/HeeminTV/NSOVVG/wiki/Options#o--open-config-file) above.
+For file format, see [`[O] - Open config file`](https://github.com/HeeminTV/NSOVVG/wiki/Options#o---open-config-file) above.
 
--# [M] - Choose master audio
+# [M] - Choose master audio
 Loads the master audio to be used in the video, and if nothing is loaded until the `[R] - Render!` option is selected, it will be mixed automatically. `*.wav;*.mp3` files are supported.
 
--# [C] - Choose the audio channels
+# [C] - Choose the audio channels
 Loads audio files for the waveform to appear in the video. Multiple selection is possible and `*.wav;*.mp3` files are supported.
 
--# [D] - Change display mode
+# [D] - Change display mode
 Defines the mode of FFmpeg's [`showwaves`](https://ffmpeg.org/ffmpeg-filters.html#toc-showwaves) filter directly. 
 
-Each press toggles between `p2p`, `point`, and `line`.
+Each press toggles between [`p2p`](https://youtu.be/8nN_dsIJc1A?si=QnbElc2M-vwoSwxO), [`line`](https://youtu.be/9v1sCOAtkH8?si=3c8huWGwPD9sOlZf), [`cline`](https://www.youtube.com/watch?v=V7Xgpi4eJYQ&list=PLT89WYRFupd6vymY5uj8JItCTJaAINLAG&index=1), and [`point`](https://youtu.be/kckbRUXvaPA?si=giI9m45azu8MQwUW&t=2177).
+
+# [F] - Configure the audio channels
+This allows you to select one of the imported channels and change the `Label Text`, `Aplification`, and `Wave Color` settings.
+![config](https://github.com/user-attachments/assets/5a902923-7540-4b18-8666-ab8834a514a6)
+
+## [L] - Label Text
+This will pop up a small text box that allows you to directly set the text of the label for the selected channel.
+![LabelText](https://github.com/user-att
+
+## [A] - Amplification
+This will pop up a small number box that allows you to directly set the amplfication (gain) for the selected channel.
+![Amplification](https://github.com/user-attachments/assets/bad2ab6b-0398-4f06-b9b6-87ed635ab34d)
+achments/assets/ac5be7a7-5ee4-48ef-a09f-f0b848ae0d3f)
+
+## [W] - Wave Color
+This will pop up a color picker that allows you to directly set the color of the waveform for the selected channel.
+![Color](https://github.com/user-attachments/assets/4fd660c0-2893-40b0-9ce1-41eca635afd0)
