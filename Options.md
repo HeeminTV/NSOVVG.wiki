@@ -95,10 +95,13 @@ It works exactly the same as individual changes, with one small text box, but `$
 ### [5] - Clear
 Remove label text from all channels.
 
-
-
 ## [A] - Amplification
 Same as [above](https://github.com/HeeminTV/NSOVVG/wiki/Options#a---amplification).
 
 ## [W] - Wave Color
 Same as [above](https://github.com/HeeminTV/NSOVVG/wiki/Options#w---wave-color).
+
+# [N] - New project
+Clears all currently loaded channels and settings.
+
+
