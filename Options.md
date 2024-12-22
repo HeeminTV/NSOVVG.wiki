@@ -56,7 +56,7 @@ This allows you to select one of the imported channels and change the `Label Tex
 
 ![config](https://github.com/user-attachments/assets/5a902923-7540-4b18-8666-ab8834a514a6)
 
-## [L] - Label Text
+## [L] - Label text
 This will pop up a small text box that allows you to directly set the text of the label for the selected channel.
 
 ![LabelText](https://github.com/user-attachments/assets/ac5be7a7-5ee4-48ef-a09f-f0b848ae0d3f)
@@ -66,7 +66,7 @@ This will pop up a small number box that allows you to directly set the amplfica
 
 ![Amplification](https://github.com/user-attachments/assets/bad2ab6b-0398-4f06-b9b6-87ed635ab34d)
 
-## [W] - Wave Color
+## [W] - Wave color
 This will pop up a color picker that allows you to directly set the color of the waveform for the selected channel.
 
 ![Color](https://github.com/user-attachments/assets/4fd660c0-2893-40b0-9ce1-41eca635afd0)
@@ -76,7 +76,7 @@ This configures settings for bulk channels.
 
 ![global](https://github.com/user-attachments/assets/e462170b-ad6b-40ce-a3a1-b3d6aef43d2f)
 
-## [L] - Label Text
+## [L] - Label text
 For variety, two basic presets and other options are provided, where `$` stands for the channel number.
 
 ![labelmacro](https://github.com/user-attachments/assets/b7dfaa88-6641-4d24-b3ec-8a11ef8727e9)
@@ -98,10 +98,54 @@ Remove label text from all channels.
 ## [A] - Amplification
 Same as [above](https://github.com/HeeminTV/NSOVVG/wiki/Options#a---amplification).
 
-## [W] - Wave Color
+## [W] - Wave color
 Same as [above](https://github.com/HeeminTV/NSOVVG/wiki/Options#w---wave-color).
+
+## [R] - Reorder the channels
+This option simply allows you to reorder the loaded channels.
+
+![jinsan-removebg-preview](https://github.com/user-attachments/assets/88b09c1a-a76c-4084-a14c-23065c8a88ac)
+
+## [N] - Remove the last channel
+Removes the last loaded channel.
 
 # [N] - New project
 Clears all currently loaded channels and settings.
 
+# [I] - Import [VGM](https://github.com/maxim-zhao/SidWizPlus/blob/cd330363fd8220ee3a0c5f0ea81e6b097534dbb3/SidWiz/SidWizPlusGUI.cs#L255) file
+This imports files like `.nsf`, `.vgm`, `.sap` and automatically **separates the channels** into wav files.
 
+When you first use this option, **NSOVVG** will ask you if you want to install some [external software](https://github.com/maxim-zhao/multidumper/). If you choose `No`, it will not proceed any further, as this software will take care of **all the processes**.
+
+If you choose `Yes`, **NSOVVG** will automatically install [`multidumper`](https://github.com/maxim-zhao/multidumper/) into its your working directory and proceed with the original steps.
+
+(Format informations are brought from [vgmpf](https://www.vgmpf.com/Wiki/).)
+* `.ay` - is the format used to house the ripped audio code for the [AY-3-8910](https://www.vgmpf.com/Wiki/index.php?title=AY-3-8910) series of audio chips. These 3-voice programmable sound generators were developed by [General Instrument](https://www.vgmpf.com/Wiki/index.php?title=General_Instrument).
+
+* `.gbs` - is a compact sound module file for ripped Game Boy sound.
+
+* `.gym` - is a sound format (similar to NSF) for the Sega Genesis.
+
+* `.hes` - is a sound format (similar to NSF) for the Sega Genesis.
+
+* `.kss` -  was originally designed to house ripped audio code from the various [MSX](https://www.vgmpf.com/Wiki/index.php?title=MSX) computer systems, but can also house Sega [Master System](https://www.vgmpf.com/Wiki/index.php?title=Master_System) and [Game Gear](https://www.vgmpf.com/Wiki/index.php?title=Game_Gear) audio.
+
+* `.nsf` - is a container format, designed by Kevin Horton, that holds audio code ripped from the ROMs of games for the Nintendo Entertainment System.
+
+* `.nsfe` - is just a regular [NSF](https://www.vgmpf.com/Wiki/index.php?title=NSF) file with a special wrapper. The wrapper allows for additional meta data for each song including titles, artists, and timing, as well as volume manipulation, a custom play list, exclusion of undesirable tracks, and a few other additions.
+
+* `.sap` - contains the machine code instructions for creating the sound effects and music for an 8-bit Atari program.
+
+* `.sfm`
+
+* `.sgc` - is an audio format that stores sections of audio software. It was originally designed to accommodate the [Master System](https://www.vgmpf.com/Wiki/index.php?title=Master_System), [Game Gear](https://www.vgmpf.com/Wiki/index.php?title=Game_Gear), and [ColecoVision](https://www.vgmpf.com/Wiki/index.php?title=ColecoVision), but technically allows for any platform that utilizes a Z80 processor and an [SN76489](https://www.vgmpf.com/Wiki/index.php?title=SN76489) audio chip.
+
+* `.spc` - holds SNES game music.
+
+* `.vgm` - logs the audio instructions sent to a wide variety of audio chips used in 8 and 16-bit video game consoles, arcade consoles, home computers, and even pinball machines.
+
+* `.vgz` - is basically the same thing as [`.vgm`](https://www.vgmpf.com/Wiki/index.php?title=VGM).
+
+* `.spu`
+
+If you choose one of the files in the above file format, **NSOVVG** will pop one of the following two windows, depending on the situation.
