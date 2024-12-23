@@ -20,9 +20,8 @@ dffont=      - Fonts for channel labels, the font name that is retrieved from th
 sizefont=    - Size of fonts for channel labels
 colorfont=   - Color of fonts for channel labels
 bgimage=     - If there is no color (black), 'None', if there is a color, HEX color tabke starting with #, if it is an image or video, the exact path.
-darkerbg=    - When importing background media, determine whether to darken it for waveform readability. If so, 'on', otherwise 'off'
+darkerbg=    - When importing background media, determine whether to darken it for waveform readability. If so, 'on', otherwise 'off'.
 [channelConfig]
-
 channel1=    - The exact path of waveform 1
 label1=      - Label text for waveform 1
 amp1=        - Amplification for waveform 1
@@ -41,7 +40,9 @@ You can save the current **NSOVVG** project as **`*.ini`**, which contains the s
 For file format, see [`[O] - Open config file`](https://github.com/HeeminTV/NSOVVG/wiki/Options#o---open-config-file) above.
 
 # [M] - Choose master audio
-Loads the master audio to be used in the video, and if nothing is loaded until the `[R] - Render!` option is selected, it will be mixed automatically. `*.wav;*.mp3` files are supported.
+Loads the master audio to be used in the video. 
+
+`*.wav;*.mp3` files are supported.
 
 # [C] - Choose the audio channels
 Loads audio files for the waveform to appear in the video. Multiple selection is possible and `*.wav;*.mp3` files are supported.
@@ -59,7 +60,7 @@ This allows you to select one of the imported channels and change the `Label Tex
 ## [L] - Label text
 This will pop up a small text box that allows you to directly set the text of the label for the selected channel.
 
-![LabelText](https://github.com/user-attachments/assets/ac5be7a7-5ee4-48ef-a09f-f0b848ae0d3f)
+![image](https://github.com/user-attachments/assets/1209e8e4-2853-4839-8f00-4255c2d5421d)
 
 ## [A] - Amplification
 This will pop up a small number box that allows you to directly set the amplfication (gain) for the selected channel.
@@ -82,18 +83,25 @@ For variety, two basic presets and other options are provided, where `$` stands 
 ![labelmacro](https://github.com/user-attachments/assets/b7dfaa88-6641-4d24-b3ec-8a11ef8727e9)
 
 ### [1] - "Channel No. $"
-\!\[channel$\]\(https://github.com/user-attachments/assets/cb5d7dd4-0091-4358-b7e9-2037d95696a6\)
+![image](https://github.com/user-attachments/assets/495e2179-dc71-422f-937c-15c0dcc32649)
 
 ### [2] - "Channel #$"
+![image](https://github.com/user-attachments/assets/2953e07b-ff04-4980-864e-037485b591f3)
 
 ### [3] - Use the name of the file
 The label texts are set to the same as the file name.
 
+![image](https://github.com/user-attachments/assets/02fed0d8-ab02-46c7-afc1-42e26cab2eb4)
+
 ### [4] - Custom
 It works exactly the same as individual changes, with one small text box, but `$` is replaced with the channel number.
 
+![image](https://github.com/user-attachments/assets/0bd393ec-bc01-40e3-b929-b8b86856b45d)
+![image](https://github.com/user-attachments/assets/5c654085-cb5f-49b9-a430-ed39c786dc82)
+
 ### [5] - Clear
-Remove label text from all channels.
+Removes label text from all channels.
+![image](https://github.com/user-attachments/assets/0c6b582d-afe1-46f3-959e-c87447f32a01)
 
 ## [A] - Amplification
 Same as [above](https://github.com/HeeminTV/NSOVVG/wiki/Options#a---amplification).
