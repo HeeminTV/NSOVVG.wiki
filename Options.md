@@ -121,9 +121,8 @@ When you first use this option, **NSOVVG** will ask you if you want to install s
 
 If you choose `Yes`, **NSOVVG** will automatically install [`multidumper`](https://github.com/maxim-zhao/multidumper/) into its your working directory and proceed with the original steps.
 
-(Format informations are brought from [vgmpf](https://www.vgmpf.com/Wiki/).)
-
 ## Supported file formats
+(Format informations are brought from [vgmpf](https://www.vgmpf.com/Wiki/).)
 
 * `.ay` - is the format used to house the ripped audio code for the [AY-3-8910](https://www.vgmpf.com/Wiki/index.php?title=AY-3-8910) series of audio chips. These 3-voice programmable sound generators were developed by [General Instrument](https://www.vgmpf.com/Wiki/index.php?title=General_Instrument).
 
@@ -154,7 +153,6 @@ If you choose `Yes`, **NSOVVG** will automatically install [`multidumper`](https
 * `.spu`
 
 ## Configure VGM rendering settings
-
 If you choose one of the files in the above file format, **NSOVVG** will pop one of the following two windows, depending on the situation.
 
 If there's only one subsong in the file: ![image](https://github.com/user-attachments/assets/fe3c5a30-9ed3-476a-93d1-d3a0711590cd)
@@ -166,7 +164,6 @@ Basically, setting the desired values ​​for `Subsong No.` and `Length` (in s
 However, if there are more than two subsongs in the file, you will get a button **`Make Full Soundtrack Video`**.
 
 ## Normal rendering
-
 ![image](https://github.com/user-attachments/assets/44e6f2f7-99bf-411e-829b-0fd1fc0d7f4f)
 
 When you press the `Confirm` button, rendering will start immediately with the settings you have set.
@@ -174,7 +171,6 @@ When you press the `Confirm` button, rendering will start immediately with the s
 After that, the channels will be loaded and ready to render!
 
 ## Full soundtrack rendering
-
 ![image](https://github.com/user-attachments/assets/d950ee48-e2fc-4e94-bb81-b44107957a08)
 
 This feature allows you to easily create a [Full Soundtrack Oscilloscope View](https://youtu.be/Jg_7hnQqrpA?si=HxrwW9bW3kmRxgjx) without any additional work.
@@ -188,3 +184,8 @@ You can also set the length of each track by double clicking on the `Length` ent
 When you press `Confirm`, it will show you the required disk space and the rendering will start!
 
 After that, it will automatically load the channels and be ready to render them to video.
+
+# [H] - Help
+Shows this help page.
+![help](https://github.com/user-attachments/assets/d614fc76-ac68-47d6-886f-184ee8bd785b)
+
