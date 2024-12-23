@@ -97,6 +97,7 @@ The label texts are set to the same as the file name.
 It works exactly the same as individual changes, with one small text box, but `$` is replaced with the channel number.
 
 ![image](https://github.com/user-attachments/assets/0bd393ec-bc01-40e3-b929-b8b86856b45d)
+
 ![image](https://github.com/user-attachments/assets/5c654085-cb5f-49b9-a430-ed39c786dc82)
 
 ### [5] - Clear
@@ -192,6 +193,41 @@ You can also set the length of each track by double clicking on the `Length` ent
 When you press `Confirm`, it will show you the required disk space and the rendering will start!
 
 After that, it will automatically load the channels and be ready to render them to video.
+
+# [V] - Vidoe settings
+Shows settings for the entire video and let you configure 'em.
+
+## [I] - Background image / video
+Loads media to use as background. `*.png;*.jpg;*.mp4;*.jpeg;*.avi` files are supported.
+
+## [C] - Background color
+This will pop up a color picker that allows you to directly set the color of background.
+
+![image](https://github.com/user-attachments/assets/2c70a178-4d28-45df-a03e-59343a3fc4e5)
+
+## [S] - Use software / hardware rendering for this time 
+Chooses between hardware rendering (GPU) and software rendering (CPU).
+
+## [W] - Configure channel array
+Configures the number of channels to be included in the left or right column.
+
+![image](https://github.com/user-attachments/assets/2f4eb083-143a-4ffe-b3aa-135dc7d39751)
+
+![image](https://github.com/user-attachments/assets/9641d0ac-0667-4a7d-87ae-bc207357ad38)
+
+The `Vertical` button stacks all channels vertically.
+
+![image](https://github.com/user-attachments/assets/d5ddf67a-bd83-4f05-bd2c-841d1c6adbc1)
+
+## [T] - Font configuration
+Sets the font to use for channel labels.
+
+![image](https://github.com/user-attachments/assets/eb42c9d8-d784-4b6f-b4e1-1b47a6e7bf13)
+
+## [R] - Change video resolution, FPS
+Literally configures basic video settings.
+
+![image](https://github.com/user-attachments/assets/f31a1dac-871a-48e3-9d1a-490bc9ca388e)
 
 # [H] - Help
 Shows this help page.
