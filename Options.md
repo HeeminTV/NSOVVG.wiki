@@ -69,7 +69,7 @@ This will pop up a small number box that allows you to directly set the amplfica
 ## [W] - Wave color
 This will pop up a color picker that allows you to directly set the color of the waveform for the selected channel.
 
-![Color](https://github.com/user-attachments/assets/4fd660c0-2893-40b0-9ce1-41eca635afd0)
+![image](https://github.com/user-attachments/assets/9671357a-6376-40a0-9368-2e2424b15930)
 
 # [G] - Global configuration
 This configures settings for bulk channels.
@@ -187,5 +187,21 @@ After that, it will automatically load the channels and be ready to render them 
 
 # [H] - Help
 Shows this help page.
+
 ![help](https://github.com/user-attachments/assets/d614fc76-ac68-47d6-886f-184ee8bd785b)
+
+# [R] - Render!
+Asks whether to render or preview the current project as a video.
+
+![image](https://github.com/user-attachments/assets/81f75ba5-d661-4612-b9c7-cddbeae9135b)
+
+## [R] - Render!
+Renders your project to **an actual video**.
+
+![image](https://github.com/user-attachments/assets/62f44a17-f232-4744-8147-06bdfafafdcf)
+
+## [P] - Preview
+Displays preview video of current project using [FFplay](https://www.ffmpeg.org/ffplay.html).
+
+![image](https://github.com/user-attachments/assets/dc507dd6-6be1-41fd-a94c-aa798695a085)
 
