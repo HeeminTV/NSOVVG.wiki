@@ -117,9 +117,14 @@ This imports files like `.nsf`, `.vgm`, `.sap` and automatically **separates the
 
 When you first use this option, **NSOVVG** will ask you if you want to install some [external software](https://github.com/maxim-zhao/multidumper/). If you choose `No`, it will not proceed any further, as this software will take care of **all the processes**.
 
+![image](https://github.com/user-attachments/assets/025050fe-97e3-4bb7-b49d-0b3f7d48eda6)
+
 If you choose `Yes`, **NSOVVG** will automatically install [`multidumper`](https://github.com/maxim-zhao/multidumper/) into its your working directory and proceed with the original steps.
 
 (Format informations are brought from [vgmpf](https://www.vgmpf.com/Wiki/).)
+
+## Supported file formats
+
 * `.ay` - is the format used to house the ripped audio code for the [AY-3-8910](https://www.vgmpf.com/Wiki/index.php?title=AY-3-8910) series of audio chips. These 3-voice programmable sound generators were developed by [General Instrument](https://www.vgmpf.com/Wiki/index.php?title=General_Instrument).
 
 * `.gbs` - is a compact sound module file for ripped Game Boy sound.
@@ -148,4 +153,38 @@ If you choose `Yes`, **NSOVVG** will automatically install [`multidumper`](https
 
 * `.spu`
 
+## Configure VGM rendering settings
+
 If you choose one of the files in the above file format, **NSOVVG** will pop one of the following two windows, depending on the situation.
+
+If there's only one subsong in the file: ![image](https://github.com/user-attachments/assets/fe3c5a30-9ed3-476a-93d1-d3a0711590cd)
+
+If there are more than two subsongs in the file: ![image](https://github.com/user-attachments/assets/e50dd4a8-1f53-4e7f-8ea2-368c7846c44f)
+
+Basically, setting the desired values ​​for `Subsong No.` and `Length` (in seconds) are both the same.
+
+However, if there are more than two subsongs in the file, you will get a button **`Make Full Soundtrack Video`**.
+
+## Normal rendering
+
+![image](https://github.com/user-attachments/assets/44e6f2f7-99bf-411e-829b-0fd1fc0d7f4f)
+
+When you press the `Confirm` button, rendering will start immediately with the settings you have set.
+
+After that, the channels will be loaded and ready to render!
+
+## Full soundtrack rendering
+
+![image](https://github.com/user-attachments/assets/d950ee48-e2fc-4e94-bb81-b44107957a08)
+
+This feature allows you to easily create a [Full Soundtrack Oscilloscope View](https://youtu.be/Jg_7hnQqrpA?si=HxrwW9bW3kmRxgjx) without any additional work.
+
+You can uncheck some of the checkboxes to exclude sound effects.
+
+You can also set the length of each track by double clicking on the `Length` entry for that track.
+
+![image](https://github.com/user-attachments/assets/0b5d4f09-95d0-41f1-9a5c-acfc9172680e)
+
+When you press `Confirm`, it will show you the required disk space and the rendering will start!
+
+After that, it will automatically load the channels and be ready to render them to video.
