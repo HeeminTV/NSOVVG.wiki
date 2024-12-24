@@ -194,7 +194,7 @@ When you press `Confirm`, it will show you the required disk space and the rende
 
 After that, it will automatically load the channels and be ready to render them to video.
 
-# [V] - Vidoe settings
+# [V] - Video settings
 Shows settings for the entire video and let you configure 'em.
 
 ## [I] - Background image / video
