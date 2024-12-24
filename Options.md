@@ -35,7 +35,7 @@ channel3=    - The exact path of waveform 3
 ```
 
 # [S] - Save config file
-You can save the current **NSOVVG** project as **`*.ini`**, which contains the settings the user has set and the channels.
+Saves the current **NSOVVG** project as **`*.ini`**, which contains the settings the user has set and the channels.
 
 For file format, see [`[O] - Open config file`](https://github.com/HeeminTV/NSOVVG/wiki/Options#o---open-config-file) above.
 
@@ -102,6 +102,7 @@ It works exactly the same as individual changes, with one small text box, but `$
 
 ### [5] - Clear
 Removes label text from all channels.
+
 ![image](https://github.com/user-attachments/assets/0c6b582d-afe1-46f3-959e-c87447f32a01)
 
 ## [A] - Amplification
